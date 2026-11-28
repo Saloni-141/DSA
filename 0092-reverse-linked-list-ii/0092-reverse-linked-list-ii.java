@@ -1,7 +1,7 @@
 
 class Solution {
     public ListNode reverseBetween(ListNode head, int left, int right) {
-        ListNode d = new ListNode(-1);
+        ListNode d = new ListNode(-1);//o(n)
         d.next = head;
         ListNode a = d;
         for(int i = 1; i < left; i++){
